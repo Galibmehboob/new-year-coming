@@ -1,0 +1,455 @@
+/* .Banner {
+    width: 80%;
+    max-width: 1440px;
+
+    margin: 0 auto;
+    border-radius: 20px;
+
+    height: 600px;
+    background: linear-gradient(180deg, rgba(9.197244644165039, 8.92899227142334, 8.92899227142334, 1), rgba(16, 16, 16, 0) 100%), url(../images/Banner\ Image.png);
+    background-repeat: no-repeat;
+
+
+    background-position: center;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+} */
+* {
+    font-family: sans-serif;
+}
+
+#hero {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 95vh;
+}
+
+.Banner {
+    width: 80%;
+    max-width: 1440px;
+
+    margin: 0 auto;
+    border-radius: 20px;
+    height: 600px;
+    background: linear-gradient(180deg, rgba(9, 9, 9, 1), rgba(16, 16, 16, 0) 100%), url(../images/Banner\ Image.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* ei line ta add koro */
+}
+
+
+.banner-title {
+    padding: 150px 440px;
+    width: 700px;
+    color: white;
+}
+
+.first-title {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.second-title {
+
+    font-size: 72px;
+}
+
+/* Second banner Style */
+.second-banner {
+    margin: 0 auto;
+    height: 800px;
+    width: 800px;
+    text-align: center;
+    /*  display: flex; */
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.sec-header {
+    color: #FF0000;
+    font-size: 80px;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.sec-para {
+    color: #FF0000;
+    font-size: 24px;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.sec-title {
+    color: #070211;
+    font-size: 48px;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* third-banner-style */
+.third-banner {
+    width: 80%;
+    max-width: 1440px;
+
+    margin: 0 auto;
+    border-radius: 20px;
+    height: 600px;
+    margin-top: 120px;
+    display: flex;
+    background: linear-gradient(90deg, rgba(9, 9, 9, 1), rgba(16, 16, 16, 0) 100%), url(../images/Vectorrr.png);
+    align-items: center;
+    background-position: center;
+}
+
+.third-content {
+    padding-left: 120px;
+    width: 100%;
+}
+
+.third-img {
+
+    width: 60%;
+}
+
+.third-header {
+    color: white;
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.third-para {
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.third-btn {
+    margin-left: 30px;
+    margin-top: 48px;
+    color: white;
+    border: none;
+    background: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* fourth-banner-style */
+.fouth-banner {
+    height: 480px;
+    max-width: 1210px;
+    text-align: center;
+
+    background-position: center;
+    background: linear-gradient(to bottom, #ffcac5, #ffffff);
+    margin: 0 auto;
+    border-radius: 20px;
+
+}
+
+.fouth-para {
+    padding-top: 150px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.fouth-btn {
+    color: #ffffff;
+    background-color: #FF0000;
+    font-size: larger;
+    font-weight: 700;
+    padding: 16px 32px;
+    border-radius: 8px;
+    border-style: none;
+}
+
+/* Fifth banner style */
+
+
+.fifth-banner {
+    margin: 120px 200px;
+    height: 460px;
+    width: 1320;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 70px;
+
+}
+
+.fifth-cards1 {
+    height: 250px;
+    width: 390px;
+
+}
+
+.fifth-cards1 h4 {
+    color: #FF0000;
+}
+
+.fifth-cards1 h1 {
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.fifth-cards1>p {
+    color: #070211;
+}
+
+.fifth-cards2 {
+    position: relative;
+    /* child element গুলোকে position করা যাবে */
+    width: 460px;
+    /* div এর আকার */
+    height: 460px;
+}
+
+.fifth-cards2 .outer-circle {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* image ঠিকভাবে fit করবে */
+    display: block;
+}
+
+.fifth-cards2 .inner-circle {
+    position: absolute;
+    top: 50%;
+    /* vertically center */
+    left: 50%;
+    /* horizontally center */
+    transform: translate(-50%, -50%);
+    /* একদম মাঝখানে বসানো */
+    width: 360px;
+    /* ভেতরের image এর আকার */
+    height: 360px;
+    border-radius: 50%;
+    /* এটাকে circle বানাবে */
+    object-fit: cover;
+    /* image ঠিকভাবে fit করবে */
+}
+
+.fifth-cards3 {
+    height: 170px;
+    width: 270px;
+    padding-bottom: 120px;
+}
+
+.fifth-cards3 h1 {
+    color: #FF0000;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/* sixth banner style */
+.sixth-banner {
+    text-align: center;
+    padding: 60px 20px;
+    /*  position: relative;
+    overflow: hidden; */
+}
+
+.sixth-content h4 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #222;
+}
+
+.sixth-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.sixth-content p {
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.5;
+}
+
+.sixth-img {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: 400px;
+}
+
+.gift-box {
+    width: 500px;
+    position: absolute;
+    z-index: 3;
+    right: 800px;
+    top: 50px;
+
+}
+
+.confetti {
+    margin-top: 400px;
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.discount {
+    position: absolute;
+    right: 100px;
+    bottom: 100px;
+    width: 220px;
+
+}
+
+/* seventh banner style */
+.seventh-banner {
+    height: 1160px;
+    width: 1320px;
+    padding-left: 100px;
+    margin-top: 180px;
+}
+
+.seventh-title {
+    line-height: .5;
+}
+
+.seventh-title h3 {
+    color: #FF0000;
+}
+
+.seventh-title h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.seventh-title>p {
+    color: #070211;
+    font-size: 20px;
+    width: 890px;
+    height: 64px;
+    line-height: 1.5;
+}
+
+.seventh-img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.seventh-img>img {
+    height: 450px;
+    width: 424px;
+}
+
+/* eighth banner style */
+.eighth-banner {
+    width: 1320px;
+    height: 616px;
+    background-color: #ffebeb;
+    border-radius: 8px;
+    margin: 50px 100px;
+}
+
+.eighth-content {
+    margin-left: 90px;
+    padding: 80px 212px;
+    align-items: center;
+    text-align: center;
+    width: 700px;
+    height: 140px;
+}
+
+.eighth-btn {
+    position: relative;
+    left: 300px;
+    top: 130px;
+
+
+
+}
+
+#email-id {
+    position: absolute;
+    width: 640px;
+    height: 70px;
+    border-bottom-left-radius: 50px;
+    border-top-left-radius: 50px;
+
+    border-style: none;
+}
+
+#submit-id {
+    position: relative;
+    left: 500px;
+    width: 210px;
+    height: 70px;
+    border-bottom-right-radius: 50px;
+    border-top-right-radius: 50px;
+    background-color: #FF0000;
+    color: #ffffff;
+    border-style: none;
+}
+
+.eighth-btn ::placeholder {
+    padding-left: 50px;
+}
+
+/* footer section */
+.footer {
+    color: #ffffff;
+    width: 1500px;
+    height: 600px;
+    background-color: black;
+    margin: 0;
+
+}
+
+.footer .footer-first {
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 100px 0;
+}
+
+.footer .footer-icon {
+    display: flex;
+    justify-content: center;
+    padding: 70px 80px;
+}
+
+.footer-icon {
+    gap: 20px;
+}
+
+.footer-end {
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 80px;
+}
+
+.footer-end input {
+    background: none;
+    border-style: none;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.footer>hr {
+    width: 1300px;
+
+}
